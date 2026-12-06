@@ -1,0 +1,1 @@
+"""LAUNDRYX FastAPI backend package."""

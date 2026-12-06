@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment files
+.env
+.env.local
+.env.*.local
+backend/.env
+frontend/.env
+
+# Databases & local uploads
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Build outputs & logs
+frontend/dist/
+dist/
+build/
+*.tsbuildinfo
+*.log
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
